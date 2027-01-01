@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **`typebox` is a peer dependency** — pi provides it, so npm no longer installs a second copy (#13).
+
 ## [0.18.0] - 2026-08-13
 
 ### Added

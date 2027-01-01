@@ -43,12 +43,10 @@
     "test:watch": "vitest",
     "prepare": "node -e \"const fs=require('fs'),cp=require('child_process');if(fs.existsSync('node_modules/husky'))cp.execFileSync('node',['node_modules/husky/bin.js'],{stdio:'inherit'})\""
   },
-  "dependencies": {
-    "typebox": "^1.3.6"
-  },
   "peerDependencies": {
     "@earendil-works/pi-ai": ">=0.80.0",
-    "@earendil-works/pi-coding-agent": ">=0.80.0"
+    "@earendil-works/pi-coding-agent": ">=0.80.0",
+    "typebox": "*"
   },
   "devDependencies": {
     "@earendil-works/pi-ai": "^0.80.7",
